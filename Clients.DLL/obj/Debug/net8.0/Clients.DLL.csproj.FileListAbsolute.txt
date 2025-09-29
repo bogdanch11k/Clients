@@ -1,0 +1,12 @@
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.csproj.AssemblyReference.cache
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.AssemblyInfoInputs.cache
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.AssemblyInfo.cs
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.csproj.CoreCompileInputs.cache
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\bin\Debug\net8.0\Clients.DLL.deps.json
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\bin\Debug\net8.0\Clients.DLL.dll
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\bin\Debug\net8.0\Clients.DLL.pdb
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.dll
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\refint\Clients.DLL.dll
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\Clients.DLL.pdb
+D:\[01] Projects\[04] Study\[06] IT Step\[11] Net\Home Work\HW_4\Clients\Clients.DLL\obj\Debug\net8.0\ref\Clients.DLL.dll

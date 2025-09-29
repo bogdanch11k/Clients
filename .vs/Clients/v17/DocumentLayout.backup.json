@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\models\\clientmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\models\\clientmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.bll\\model\\clientviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|solutionrelative:clients.bll\\model\\clientviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.bll\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|solutionrelative:clients.bll\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.bll\\model\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|solutionrelative:clients.bll\\model\\clientmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.dll\\clientscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|solutionrelative:clients.dll\\clientscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.dll\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|solutionrelative:clients.dll\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.dll\\clients.dll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{013901FA-B185-4F70-A17B-26D7FF69082E}|Clients.DLL\\Clients.DLL.csproj|solutionrelative:clients.dll\\clients.dll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\models\\add\\addmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\models\\add\\addmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\models\\add\\addmenurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\models\\add\\addmenurun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients\\clients.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C135D4C1-B024-4DBD-8147-3C42C6EF3E49}|Clients\\Clients.csproj|solutionrelative:clients\\clients.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|d:\\[01] projects\\[04] study\\[06] it step\\[11] net\\home work\\hw_4\\clients\\clients.bll\\clients.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C20420FE-FAE2-4A67-BF02-197538482D96}|Clients.BLL\\Clients.BLL.csproj|solutionrelative:clients.bll\\clients.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientViewer.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Model\\ClientViewer.cs",
+              "RelativeDocumentMoniker": "Clients.BLL\\Model\\ClientViewer.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Model\\ClientViewer.cs",
+              "RelativeToolTip": "Clients.BLL\\Model\\ClientViewer.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:23:41.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Program.cs",
+              "RelativeDocumentMoniker": "Clients\\Program.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Program.cs",
+              "RelativeToolTip": "Clients\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAMwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:16:25.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\ClientService.cs",
+              "RelativeDocumentMoniker": "Clients.BLL\\ClientService.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\ClientService.cs",
+              "RelativeToolTip": "Clients.BLL\\ClientService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:47:43.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "addMenu.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Add\\addMenu.cs",
+              "RelativeDocumentMoniker": "Clients\\Models\\Add\\addMenu.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Add\\addMenu.cs",
+              "RelativeToolTip": "Clients\\Models\\Add\\addMenu.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowFcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:21:06.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClientsContext.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\ClientsContext.cs",
+              "RelativeDocumentMoniker": "Clients.DLL\\ClientsContext.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\ClientsContext.cs",
+              "RelativeToolTip": "Clients.DLL\\ClientsContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T10:01:21.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "addMenuRun.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Add\\addMenuRun.cs",
+              "RelativeDocumentMoniker": "Clients\\Models\\Add\\addMenuRun.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Add\\addMenuRun.cs",
+              "RelativeToolTip": "Clients\\Models\\Add\\addMenuRun.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:30:54.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clientMenu.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\clientMenu.cs",
+              "RelativeDocumentMoniker": "Clients\\Models\\clientMenu.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\clientMenu.cs*",
+              "RelativeToolTip": "Clients\\Models\\clientMenu.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:44:33.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientModel.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Model\\ClientModel.cs",
+              "RelativeDocumentMoniker": "Clients.BLL\\Model\\ClientModel.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Model\\ClientModel.cs",
+              "RelativeToolTip": "Clients.BLL\\Model\\ClientModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:54:46.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Clients.DLL.csproj",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\Clients.DLL.csproj",
+              "RelativeDocumentMoniker": "Clients.DLL\\Clients.DLL.csproj",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\Clients.DLL.csproj",
+              "RelativeToolTip": "Clients.DLL\\Clients.DLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T21:26:44.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "Clients\\Models\\Menu.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Models\\Menu.cs",
+              "RelativeToolTip": "Clients\\Models\\Menu.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:20:41.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\Entities\\Client.cs",
+              "RelativeDocumentMoniker": "Clients.DLL\\Entities\\Client.cs",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.DLL\\Entities\\Client.cs",
+              "RelativeToolTip": "Clients.DLL\\Entities\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:39:49.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\App.config",
+              "RelativeDocumentMoniker": "Clients\\App.config",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\App.config",
+              "RelativeToolTip": "Clients\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-28T16:19:49.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Clients.BLL.csproj",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Clients.BLL.csproj",
+              "RelativeDocumentMoniker": "Clients.BLL\\Clients.BLL.csproj",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients.BLL\\Clients.BLL.csproj",
+              "RelativeToolTip": "Clients.BLL\\Clients.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T09:45:53.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Clients.csproj",
+              "DocumentMoniker": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Clients.csproj",
+              "RelativeDocumentMoniker": "Clients\\Clients.csproj",
+              "ToolTip": "D:\\[01] Projects\\[04] Study\\[06] IT Step\\[11] Net\\Home Work\\HW_4\\Clients\\Clients\\Clients.csproj",
+              "RelativeToolTip": "Clients\\Clients.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T14:50:37.366Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
